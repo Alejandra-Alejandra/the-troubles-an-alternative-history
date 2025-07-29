@@ -1,0 +1,30 @@
+title: Kidnapping Shergar
+new-page: true
+on-arrival: month_actions += 0
+view-if: year == 1983 and month = 2
+is-card: true
+card-image: img/colour/Shergar.jpg
+frequency: 100
+tags: para_affairs_colour
+
+= Kidnapping Shergar
+
+Some of our friends in the provisionals have given us a great deal of detail about the retired Irish race horse Shergar.
+
+Shergar won the Epsom Derby in England by ten lengths - the largest winning margin in the entire history of the race.
+
+He is by far Ireland's best stud and worth tens of millions of pounds. Should we help our comrades kidnap Shergar to gain some much needed funds?
+  
+- @yes: Of course, we ought to retaliate against Britain for profiting from Irish horses!
+- @no: What stupidity, we don't have any men who could handle a horse.
+
+@yes
+on-arrival: Galway_support -= 0.05
+
+What the hell! The horse injured itself in a panic and we had to kill the damn thing. Now the horse obsessed feckers in Galway are pissed at us.
+
+@no
+choose-if: INLA_relation >= 75 and (INLA_under_fullcontrol = 1 or INLA_under_control = 1)
+unavailable-subtitle: You need either more control over the INLA, or better relations with it.
+
+It's a good thing we didn't waste our time. The provisionals lost control of the horse and had to kill the poor things.
